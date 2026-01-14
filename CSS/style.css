@@ -1,0 +1,331 @@
+body{
+    margin: 0;
+    background-color: #FFF9EB;
+}
+
+/* navbar */
+
+header nav{
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid rgb(254, 236, 209);
+    box-shadow: 0 0.5px 5px rgba(0, 0, 0, 0.155);
+    --bs-navbar-nav-link-padding-x: 0;
+}
+
+nav .container{
+    margin: 0 50px;
+}
+
+.logo-nav{
+    background-color: #FF4F17;
+    width: 48px;
+    height: 48px;
+    margin-right: 12px;
+}
+
+.navbar-brand h1{
+    color: rgb(6.453% 9.374% 15.68%);
+}
+
+.navbar-brand p{
+    color: rgb(41.55% 44.71% 51.05%);
+    font-size: 14px;
+}
+
+.icons-nav img{
+    width: 38px;
+    height: 38px;
+    border: 2px solid #FFB86A;
+    cursor: pointer;
+}
+
+.icons-nav i{
+    color: rgb(75, 86, 102);
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.icons-nav i:hover{
+    color: #F54900;
+}
+
+.navbar-nav{
+    gap: 23px;
+    --bs-nav-link-padding-y: 0;
+}
+
+
+
+/* section */
+
+main{
+    padding: 48px 40px;
+    margin: 0 3%;
+}
+
+@media(max-width: 1280px){
+    main{
+        margin: 0;
+}
+}
+
+section{
+    height: 750px;  
+    border: 1px solid rgb(254, 236, 209);
+}
+
+
+.image .reviews{
+    bottom: 97%;
+    left: 5%;
+    width: fit-content;
+}
+
+.image .feedback{
+    width: 90%;
+    bottom: 23%;
+}
+
+.reviews .icon-star{
+    color: #FDC700;
+}
+
+.feedback .icon-1{
+    color: #FF6900;
+    background-color: transparent;
+}
+
+.feedback .icon-2{
+    color: #FB2C36;
+    background-color: transparent;
+}
+
+.feedback .icon-3{
+    color: #2B7FFF;
+    background-color: transparent;
+}
+
+.reviews p,
+.feedback p{
+    color: rgb(41.55% 44.71% 51.05%);
+    font-size: 14px;
+}
+
+.feedback h5,
+.reviews h5{
+    color: rgb(6.453% 9.374% 15.68%);
+}
+
+
+.detail .content{
+    padding: 40px;
+    overflow: auto;
+}
+
+.detail .content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.detail .content::-webkit-scrollbar-thumb {
+    background-color: rgb(255 219 210);
+}
+
+.type .level{
+    background-color: #DBFCE7;
+}
+
+.type .level h5{
+    color: rgb(0% 51% 20.98%);
+    font-size: 12px;
+}
+
+.type .country{
+    background-color: #DBEAFE;
+}
+
+.type .country h5{
+    color: rgb(7.791% 27.91% 90.18%);
+    font-size: 12px;
+}
+
+.food h1{
+    color: rgb(6.453% 9.374% 15.68%);
+    font-size: 36px;
+}
+
+.food p{
+    color: rgb(28.88% 33.35% 39.61%);
+    font-size: 18px;
+}
+
+.icons .icon{
+    color: #F54900;
+    background-color: rgb(255 237 212);
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.icons .icon:hover{
+    background-color: #FFD6A7;
+}
+
+
+
+
+
+.nav-pills{
+    --bs-nav-pills-link-active-color: rgb(89.67% 36.14% 0%);
+    --bs-nav-pills-link-active-bg : transparent;
+}
+
+.pills{
+    overflow: hidden;
+}
+
+.pills .nav{
+    --bs-nav-link-color: rgb(104 112 128);
+    --bs-nav-link-hover-color : rgb(54, 65, 83);
+}
+
+.pills button.active{
+    border-bottom: 2px solid rgb(89.67% 36.14% 0%);
+}
+
+.show .pills-title{
+    background-color: rgb(255, 249, 236);
+}
+
+
+.tab-2 .pills-title{ 
+    background-color: rgb(255, 255, 255);
+}
+
+.pills-title p{
+    color: rgb(28.88% 33.35% 39.61%);
+}
+
+.pills-title>p{
+    font-size: 18px;
+}
+
+.pills-title h3{
+    color: rgb(6.453% 9.374% 15.68%);
+}
+
+.pills-title h6{
+    color: rgb(255, 255, 255);
+    font-size: 12px;
+    background-color: #FF6900;
+    height: 24px;
+    width: 24px;
+}
+
+.tab-2 h6{
+    color: rgb(255, 255, 255);
+    background-color: #FF6900;
+    height: 48px;
+    width: 48px;
+}
+
+.pills-title p{
+    color: rgb(21.15% 25.5% 32.47%);
+}
+
+.parts{
+    margin-bottom: 12px;
+}
+
+.detail .content>button{
+    width: fit-content;
+    padding: 12px 24px;
+    border-radius: 12px;
+    background-image: linear-gradient(to right, rgb(255 105 0), rgb(251 44 54));
+    transition: background-image 0.2s ease;
+    transition: transform 0.2s ease;
+}
+
+.detail .content>button:hover{
+    background-image: linear-gradient(to right, rgb(245 74 0), rgb(231 0 11));
+    transform: scale(1.05);
+}
+
+.detail .content>hr{
+    margin: 32px 0 24px 0;
+}
+
+.tab-3 .parts{
+    background-color: #F9FAFB;
+}
+
+.icon-0{
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.icon-1{
+    color: #F54900;
+    background-color: rgb(255 237 212);
+}
+
+.icon-2{
+    color: #155DFC;
+    background-color: #DBEAFE;
+}
+
+.icon-3{
+    color: #D08700;
+    background-color: #FEF9C2;
+}
+
+.icon-4{
+    color: #E7000B;
+    background-color: #FFE2E2;
+}
+
+.icon-5{
+    color: #00A63E;
+    background-color: #DBFCE7;
+}
+
+.icon-6{
+    color: #E60076;
+    background-color: #FCE7F3;
+}
+
+
+
+.tab-4 .parts{
+    background-color: #FFFBEB;
+    border-left: 4px solid #FFB900;
+}
+
+.tab-4 p{
+    color: rgb(21.15% 25.5% 32.47%);
+    margin-right: 12px;
+}
+
+.tab-4 i{
+    color: #E17100;
+    margin-right: 12px;
+}
+
+.row{
+    --bs-gutter-x: 0rem;
+}
+
+
+.inform{
+    box-shadow: 1.5px 0 5px rgba(0, 0, 0, 0.14);
+    top: 380px;
+    right: 450px;
+    width: fit-content;
+    height: fit-content;
+}
+
+.inform h3{
+    color: rgb(49.99% 13.37% 99.6%);
+}
